@@ -1,0 +1,18 @@
+# Godot
+.godot/
+*.translation
+# Never commit signing keys or credentials
+*.keystore
+*.jks
+export_presets.cfg
+export_credentials.cfg
+# Builds
+*.apk
+*.aab
+build/
+# Blender backups
+*.blend1
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,19 @@
+PROGRESS SUMMARY - STEP 01: PROJECT SKELETON (M0)
+Date: 30 Nov 2026
+
+WHAT WAS DONE
+- Created the project folder structure from the approved plan (core, systems, data, entities, world, ui, assets, art_source, tests, docs).
+- Created project.godot: portrait 1080x1920, Compatibility renderer, Godot 4.7 features, main scene = world/main.tscn.
+- Created world/main.tscn: a single label "M0 startup check OK". It is a TEMPORARY check screen, not gameplay.
+- Created .gitignore (keeps keystores, passwords, builds out of Git), .gitattributes, README.md, PROJECT_STATUS.md.
+- Created docs/DECISIONS.md, docs/ASSET_LOG.md, docs/CONCEPT.txt.
+
+WHAT WAS NOT DONE / NOT VERIFIED
+- The project was not opened in Godot by the assistant (Godot is not available in the assistant's environment). The files are written by hand and may need small fixes.
+- No Git commit yet. No Android setup yet.
+
+HOW TO CONTINUE (for anyone picking this up)
+1. Read PROJECT_STATUS.md and docs/DECISIONS.md.
+2. Open project.godot in Godot 4.7.2 and press F5. Expected: window showing "M0 startup check OK".
+3. If it errors, copy the error text or a screenshot and fix project.godot / world/main.tscn.
+4. Then commit to Git and move to M1.
